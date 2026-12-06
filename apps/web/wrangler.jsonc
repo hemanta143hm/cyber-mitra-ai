@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "cyber-mitra-ai-web",
+  "name": "cyber-mitra-ai",
   "main": ".open-next/worker.js",
   "compatibility_date": "2026-12-06",
   "compatibility_flags": ["nodejs_compat"],
