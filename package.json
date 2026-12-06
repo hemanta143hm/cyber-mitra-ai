@@ -1,0 +1,14 @@
+{
+  "name": "cyber-mitra-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cyber Mitra AI - Personal Cyber Safety, Scam Detection & Emergency Support Platform",
+  "scripts": {
+    "dev": "npm --prefix apps/web run dev",
+    "build": "npm --prefix apps/web run build",
+    "start": "npm --prefix apps/web run start",
+    "worker:dev": "npm --prefix workers/api run dev",
+    "worker:deploy": "npm --prefix workers/api run deploy",
+    "install:all": "npm --prefix apps/web install && npm --prefix workers/api install"
+  }
+}

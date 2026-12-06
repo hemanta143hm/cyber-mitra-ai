@@ -1,0 +1,9 @@
+name = "cyber-mitra-api"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+
+[vars]
+APP_NAME = "Cyber Mitra AI"
+GEMINI_MODEL = "gemini-2.0-flash"
+EMAIL_PROVIDER = "resend"
+EMAIL_FROM = "alerts@cybermitra.local"

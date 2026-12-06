@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Next.js
+apps/web/.next/
+apps/web/out/
+
+# Cloudflare Workers
+workers/api/.wrangler/
+workers/api/dist/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+workers/api/.dev.vars
+
+# Logs & OS
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Local Termux test data
+.cyber-mitra-local-db.json
