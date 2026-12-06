@@ -9,23 +9,28 @@
     "lint": "next lint",
     "postinstall": "node scripts/termux-swc-wasm-fallback.cjs",
     "predev": "node scripts/termux-swc-wasm-fallback.cjs",
-    "prebuild": "node scripts/termux-swc-wasm-fallback.cjs"
+    "prebuild": "node scripts/termux-swc-wasm-fallback.cjs",
+    "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
+    "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
+    "cf-typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts"
   },
   "dependencies": {
+    "@next/swc-wasm-nodejs": "^15.5.29",
     "jsqr": "^1.4.0",
     "lucide-react": "^0.468.0",
-    "next": "14.2.21",
+    "next": "^15.5.29",
     "react": "^18.3.1",
-    "react-dom": "^18.3.1",
-    "@next/swc-wasm-nodejs": "14.2.21"
+    "react-dom": "^18.3.1"
   },
   "devDependencies": {
+    "@opennextjs/cloudflare": "^1.20.20",
     "@types/node": "^20.17.10",
     "@types/react": "^18.3.12",
     "@types/react-dom": "^18.3.1",
     "autoprefixer": "^10.4.20",
     "postcss": "^8.4.49",
     "tailwindcss": "^3.4.17",
-    "typescript": "^5.7.2"
+    "typescript": "^5.7.2",
+    "wrangler": "^4.171.0"
   }
 }

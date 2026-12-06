@@ -24,3 +24,5 @@ Thumbs.db
 
 # Local Termux test data
 .cyber-mitra-local-db.json
+.open-next/
+cloudflare-env.d.ts

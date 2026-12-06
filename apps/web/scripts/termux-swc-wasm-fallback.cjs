@@ -1,6 +1,15 @@
 const fs = require("fs");
 const path = require("path");
 
+const isTermux =
+  (process.env.PREFIX || "").includes("/com.termux/") ||
+  Boolean(process.env.TERMUX_VERSION);
+
+if (!isTermux) {
+  console.log("[termux-swc] Skipped outside Termux.");
+  process.exit(0);
+}
+
 const file = path.join(
   __dirname,
   "../node_modules/next/dist/build/swc/index.js"
@@ -26,6 +35,6 @@ if (source.includes(patched)) {
   fs.writeFileSync(file, source);
   console.log("[termux-swc] Android ARM WASM-first fallback enabled.");
 } else {
-  console.error("[termux-swc] Unexpected Next.js loader code. No changes made.");
+  console.error("[termux-swc] Unexpected Next.js loader code.");
   process.exit(1);
 }
